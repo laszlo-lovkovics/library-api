@@ -1,5 +1,5 @@
 from fastapi import APIRouter, Path, HTTPException, Query, Depends
-from ..models import Book, Author
+from ..models import Book
 from typing import Annotated
 
 router = APIRouter(

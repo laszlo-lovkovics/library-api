@@ -9,4 +9,4 @@ class Book(BaseModel):
 
 class Author(BaseModel):
     name: str
-    nationality: str
+    nationality: str = "unknown"
